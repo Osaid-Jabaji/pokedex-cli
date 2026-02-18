@@ -1,0 +1,13 @@
+
+> pokedex-cli@1.0.0 dev
+> npx tsc && node dist/main.js
+
+src/command_map.ts(5,59): error TS2339: Property 'nextLocationsURL' does not exist on type 'State'.
+src/command_map.ts(11,11): error TS2339: Property 'nextLocationsURL' does not exist on type 'State'.
+src/command_map.ts(12,11): error TS2339: Property 'prevLocationsURL' does not exist on type 'State'.
+src/command_mapb.ts(4,14): error TS2339: Property 'prevLocationsURL' does not exist on type 'State'.
+src/command_mapb.ts(10,59): error TS2339: Property 'prevLocationsURL' does not exist on type 'State'.
+src/command_mapb.ts(16,11): error TS2339: Property 'nextLocationsURL' does not exist on type 'State'.
+src/command_mapb.ts(17,11): error TS2339: Property 'prevLocationsURL' does not exist on type 'State'.
+src/commands.ts(1,15): error TS2305: Module '"./state.js"' has no exported member 'CLICommand'.
+src/state.ts(8,28): error TS2304: Cannot find name 'CLICommand'.
